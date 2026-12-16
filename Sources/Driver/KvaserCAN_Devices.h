@@ -97,7 +97,7 @@
 #define OPTION_USB_LEAF_PRO_HS_V2_DEVICE         1 ///< Kvaser Leaf Pro HS v2 (00843-4)
 #define OPTION_USB_USBCAN_PRO_2HS_V2_DEVICE      0 ///< Kvaser USBcan Pro 2xHS v2 (00752-9)
 #define OPTION_USB_MEMO_2HS_DEVICE               0 ///< Kvaser Memorator 2xHS v2 (00821-2)
-#define OPTION_USB_MEMO_PRO_2HS_V2_DEVICE        0 ///< Kvaser Memorator Pro 2xHS v2 (00819-9)
+#define OPTION_USB_MEMO_PRO_2HS_V2_DEVICE        1 ///< Kvaser Memorator Pro 2xHS v2 (00819-9)
 #define OPTION_USB_HYBRID_CANLIN_DEVICE          0 ///< Kvaser Hybrid 2xCAN/LIN (00965-3)
 #define OPTION_USB_ATI_USBCAN_PRO_2HS_V2_DEVICE  0 ///< ATI USBcan Pro 2xHS v2 (00969-1)
 #define OPTION_USB_ATI_MEMO_PRO_2HS_V2_DEVICE    0 ///< ATI Memorator Pro 2xHS v2 (00971-4)
@@ -434,7 +434,13 @@ typedef enum kavser_device_family_t_ {
 #if (OPTION_USB_MEMO_PRO_2HS_V2_DEVICE != 0)
     #define USB_MEMO_PRO_2HS_V2_PRODUCT_ID  266U
     #define USB_MEMO_PRO_2HS_V2_DRV_FAMILY  KVASER_USB_MHYDRA_DEVICE_FAMILY
-    #error Device properties not defined!
+    #define USB_MEMO_PRO_2HS_V2_NUM_CHANNELS  1U  // TODO: 2x HS
+    #define USB_MEMO_PRO_2HS_V2_CAN_CLOCK   80U
+    #define USB_MEMO_PRO_2HS_V2_TIMER_FREQ  80U
+    #define USB_MEMO_PRO_2HS_V2_CAP_CANFD   true
+    #define USB_MEMO_PRO_2HS_V2_CAP_NONISO  true
+    #define USB_MEMO_PRO_2HS_V2_CAP_SILENT_MODE  true
+    #define USB_MEMO_PRO_2HS_V2_CAP_ERROR_FRAME  true
 #endif
 /** @} */
 
