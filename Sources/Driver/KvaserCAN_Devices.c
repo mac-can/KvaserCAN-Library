@@ -142,7 +142,7 @@ const CANDEV_Device_t CANDEV_Devices[] = {
     #error Device not supported!
 #endif
 #if (OPTION_USB_MEMO_PRO_2HS_V2_DEVICE != 0)
-    #error Device not supported!
+    {KVASER_VENDOR_ID, USB_MEMO_PRO_2HS_V2_PRODUCT_ID, USB_MEMO_PRO_2HS_V2_NUM_CHANNELS},
 #endif
 #if (OPTION_USB_HYBRID_CANLIN_DEVICE != 0)
     #error Device not supported!
@@ -309,7 +309,7 @@ static const struct kavser_can_device_t_ {
     #error Device not supported!
 #endif
 #if (OPTION_USB_MEMO_PRO_2HS_V2_DEVICE != 0)
-    #error Device not supported!
+    {USB_MEMO_PRO_2HS_V2_PRODUCT_ID, USB_MEMO_PRO_2HS_V2_DRV_FAMILY, USB_MEMO_PRO_2HS_V2_NUM_CHANNELS, USB_MEMO_PRO_2HS_V2_CAN_CLOCK, USB_MEMO_PRO_2HS_V2_TIMER_FREQ, USB_MEMO_PRO_2HS_V2_CAP_CANFD, USB_MEMO_PRO_2HS_V2_CAP_NONISO, USB_MEMO_PRO_2HS_V2_CAP_SILENT_MODE, USB_MEMO_PRO_2HS_V2_CAP_ERROR_FRAME},
 #endif
 #if (OPTION_USB_HYBRID_CANLIN_DEVICE != 0)
     #error Device not supported!
